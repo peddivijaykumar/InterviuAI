@@ -1,0 +1,131 @@
+/* 🌌 Background */
+.mcq-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+/* 🧊 Card */
+.mcq-card {
+  width: 500px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  border-radius: 18px;
+  padding: 30px;
+  color: white;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+  animation: fadeIn 0.6s ease-in-out;
+  text-align: center;
+}
+
+/* 🎬 Fade animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 📝 Title */
+.mcq-title {
+  font-size: 26px;
+  margin-bottom: 20px;
+}
+
+/* ❓ Question */
+.question {
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+/* 📦 Options container */
+.options-container {
+  margin-top: 10px;
+}
+
+/* 🔘 Option buttons */
+.option-btn {
+  width: 100%;
+  margin: 10px 0;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Hover */
+.option-btn:hover {
+  background: rgba(255, 255, 255, 0.35);
+  transform: scale(1.03);
+}
+
+/* Click */
+.option-btn:active {
+  transform: scale(0.97);
+}
+
+/* 📊 Progress */
+.progress-text {
+  margin-top: 15px;
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+/* 🎉 Result screen */
+.mcq-result {
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+.result-title {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.score-text {
+  font-size: 18px;
+  color: #22c55e;
+}
+
+/* 🔙 Back button */
+.back-btn {
+  margin-top: 20px;
+  padding: 10px;
+  width: 100%;
+  border: none;
+  border-radius: 10px;
+  background: rgba(255,255,255,0.2);
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.back-btn:hover {
+  background: rgba(255,255,255,0.35);
+  transform: scale(1.03);
+}
+
+/* ⏳ Loading */
+.loading {
+  color: white;
+  text-align: center;
+  font-size: 18px;
+  margin-top: 50px;
+  animation: pulse 1s infinite;
+}
+
+/* 🔄 Loading animation */
+@keyframes pulse {
+  0% { opacity: 0.5; }
+  50% { opacity: 1; }
+  100% { opacity: 0.5; }
+}

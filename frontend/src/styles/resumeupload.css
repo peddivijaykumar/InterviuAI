@@ -1,0 +1,119 @@
+/* 🌌 Background */
+.container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  animation: gradientMove 6s infinite alternate;
+}
+
+/* ✨ Animated gradient */
+@keyframes gradientMove {
+  0% { background-position: left; }
+  100% { background-position: right; }
+}
+
+/* 🧊 Card */
+.card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  padding: 30px;
+  border-radius: 18px;
+  width: 420px;
+  text-align: center;
+  color: white;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+/* 🎬 Fade animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 📄 Title */
+.title {
+  margin-bottom: 20px;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+/* 📦 Upload Box */
+.upload-box {
+  border: 2px dashed rgba(255,255,255,0.6);
+  padding: 25px;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+/* Hover effect */
+.upload-box:hover {
+  background: rgba(255,255,255,0.15);
+  transform: scale(1.03);
+}
+
+/* 📂 File input */
+.file-input {
+  margin-bottom: 10px;
+  color: white;
+}
+
+/* 📝 Text */
+.upload-text {
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+/* 🔘 Button base */
+.btn {
+  margin-top: 20px;
+  padding: 12px;
+  width: 100%;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* 🚀 Primary button */
+.btn-primary {
+  background: linear-gradient(45deg, #4f46e5, #6366f1);
+  color: white;
+  box-shadow: 0 5px 15px rgba(79,70,229,0.5);
+}
+
+/* Hover */
+.btn-primary:hover {
+  transform: translateY(-2px) scale(1.03);
+  box-shadow: 0 10px 25px rgba(79,70,229,0.7);
+}
+
+/* Click effect */
+.btn-primary:active {
+  transform: scale(0.97);
+}
+
+/* 💫 Glow effect */
+.btn-primary::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  opacity: 0;
+  transition: 0.3s;
+}
+
+.btn-primary:hover::after {
+  opacity: 0.2;
+}
